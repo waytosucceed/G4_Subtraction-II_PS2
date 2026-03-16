@@ -1,0 +1,227 @@
+{
+  "heading": "G4_Subtracting 3-Digit Numbers and 4-digits Numbers with Borrowing",
+  "topics": [
+    {
+        "heading": "Subtracting 3-Digit Numbers and 4-digits Numbers with Borrowing",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Inside the treasure vault, Ayan reads a subtraction carved on a stone wall. Which addition correctly checks this subtraction?"
+    ],
+    "options": [
+      { "text": "4321 + 562 = 3759" },
+      { "text": "3759 + 562 = 4321" },
+      { "text": "3759 + 4321 = 562" },
+      { "text": "562 + 4321 = 4883" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/31.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "On another stone tablet, Ayan solves a large subtraction written in the cave records. Which addition correctly checks this subtraction?"
+    ],
+    "options": [
+      { "text": "3437 + 3857 = 7294" },
+      { "text": "3857 + 7294 = 3437" },
+      { "text": "3437 + 7294 = 3857" },
+      { "text": "3857 + 3437 = 7284" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/32.png"
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Nearby, Mia checks another subtraction written on a cave wall. Which addition correctly checks her answer?"
+    ],
+    "options": [
+      { "text": "3887 + 4728 = 8605" },
+      { "text": "3887 + 8615 = 4728" },
+      { "text": "8615 + 4728 = 3887" },
+      { "text": "4728 + 3887 = 8615" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/33.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "While examining an old cave record, Ayan notices that one step in the subtraction is incorrect. Which place value has mistakes?"
+    ],
+    "options": [
+      { "text": "Ones place" },
+      { "text": "Tens place" },
+      { "text": "Hundreds place" },
+      { "text": "Thousands place" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/34.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "On another stone tablet, Ayan and Mia carefully study a vertical subtraction. They realise that one step was done wrongly. Which place value has the mistake?"
+    ],
+    "options": [
+      { "text": "Ones place" },
+      { "text": "Tens place" },
+      { "text": "Hundreds place" },
+      { "text": "Thousands place" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/36.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "While reading a treasure record on a stone tablet, Ayan finds a subtraction with a missing digit. Find the value of P."
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/38.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "On an old cave record, two digits in a subtraction are missing. Find the correct values of P and Q."
+    ],
+    "options": [
+      { "text": "1 and 4" },
+      { "text": "2 and 3" },
+      { "text": "3 and 5" },
+      { "text": "4 and 3" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/39.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Mia checks another damaged stone slab where two digits are unclear in a subtraction. Find the correct values of P and Q."
+    ],
+    "options": [
+      { "text": "2 and 4" },
+      { "text": "3 and 5" },
+      { "text": "1 and 6" },
+      { "text": "2 and 3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Ayan and Mia solve a large subtraction carved on a cave wall. Both students get different answers. Whose solution is right?"
+    ],
+    "options": [
+      { "text": "Ayan" },
+      { "text": "Mia" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/43.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "On another stone shelf, the same subtraction is solved in two different ways by Ayan and Mia. Whose solution is right?"
+    ],
+    "options": [
+      { "text": "Ayan" },
+      { "text": "Mia" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/44.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A cave record shows the final number after subtraction, but the starting number is missing. Find the missing number."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["_","_","_",null],
+    "place": ["TH","H","T", "O"],
+    
+    "top": ["_","_","_","_"],
+    "bottom": ["2","8", "9", "1"],
+    "result": ["1","9","8","0"]
+  },
+  "input": ["","","",""],
+  "answer": ["4","8","7","1"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "On another stone tablet, the starting number is not clearly recorded, but the subtraction result is shown. Find the missing number."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["_","_","_",null],
+    "place": ["TH","H","T", "O"],
+    "top": ["_","_","_","_"],
+    "bottom": ["4","0", "9", "0"],
+    "result": ["3","9","8","2"]
+  },
+  "input": ["","","",""],
+  "answer": ["8","0","7","2"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Before moving deeper into the cave, Mia checks one final subtraction on a wall. Find the missing number."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["_","_",null,null],
+    "place": ["TH","H","T", "O"],
+    "top": ["_","_","_","_"],
+    "bottom": ["2","9", "5", "0"],
+    "result": ["5","2","4","3"]
+  },
+  "input": ["","","",""],
+  "answer": ["8","1","9","3"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "To verify another treasure record in the cave, Ayan solves the subtraction carved on a stone tablet. Find the difference."
+    ],
+    "type": "addition",
+    "layout": {
+      "carry": ["_","_","_","_"],
+    "place": ["TH","H","T", "O"],
+    "top": ["7","4","2","3"],
+    "bottom": [null,"5", "8", "6"],
+    "result": ["_","_","_","_"]
+  },
+  "input": ["","","",""],
+  "answer": ["6","8","3","7"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "On another stone tablet in the treasure vault, Mia finds a subtraction record. Find the difference."
+    ],
+    "type": "addition",
+    "layout": {
+      "carry": [null,"_","_","_"],
+    "place": ["TH","H","T", "O"],
+    "top": ["6","5","4","2"],
+    "bottom": [null,"3", "8", "7"],
+    "result": ["_","_","_","_"]
+  },
+  "input": ["","","",""],
+  "answer": ["6","1","5","5"]
+  }
+]
+
+      }
+  ]
+}
